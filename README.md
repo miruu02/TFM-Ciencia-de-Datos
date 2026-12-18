@@ -2,9 +2,9 @@
 
 Trabajo de Fin de Máster — Máster Universitario en Ciencia de Datos (UOC)
 
-Autora: Miriam Ortuño Solvas 
+**Autora:** Miriam Ortuño Solvas 
 
-Tutor: Santiago Rojo Muñoz · Curso 2026-2027
+**Tutor:** Santiago Rojo Muñoz · Curso 2026-2027
 
 ## Contenido
 
