@@ -1,7 +1,10 @@
 # Segmentación de clientes y fidelización
 
 Trabajo de Fin de Máster — Máster Universitario en Ciencia de Datos (UOC)
-Autora: Miriam Ortuño Solvas · Tutor: Santiago Rojo Muñoz · Curso 2026-2027
+
+Autora: Miriam Ortuño Solvas 
+
+Tutor: Santiago Rojo Muñoz · Curso 2026-2027
 
 ## Contenido
 
